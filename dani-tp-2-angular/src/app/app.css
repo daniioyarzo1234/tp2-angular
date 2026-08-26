@@ -1,0 +1,11 @@
+h4{
+    color: white;
+}
+
+p{
+    color: white;
+}
+.mx-auto{
+    background: #6269f0;
+background: radial-gradient(circle, rgba(98, 105, 240, 1) 0%, rgba(33, 157, 207, 1) 100%);
+}
